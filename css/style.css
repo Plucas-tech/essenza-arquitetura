@@ -516,3 +516,75 @@ input, select, textarea, button {
 .contact-form button:hover {
     background-color: var(--color-secondary);
 }
+
+/* Footer */
+
+.footer {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 64px 5% 24px;
+}
+
+.footer-container {
+    max-width: 1710px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 64px;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-brand p {
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 400px;
+    color: var(--color-accent);
+}
+
+.footer-logo {
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--color-white);
+}
+
+.footer-container h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.footer-container ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    list-style: none;
+}
+
+.footer-container li a {
+    font-size: 16px;
+    color: var(--color-accent);
+    transition: color 0.3s ease;
+}
+
+.footer-container li a:hover {
+    color: var(--color-white);
+}
+
+.footer-bottom {
+    max-width: 1710px;
+    margin: 48px auto 0;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: var(--color-accent);
+    line-height: 1.6;
+}
