@@ -108,6 +108,28 @@ input, select, textarea, button {
     color: var(--color-secondary);
 }
 
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: var(--color-primary);
+    cursor: pointer;
+}
+
+.menu-toggle svg {
+    width: 28px;
+    height: 28px;
+}
+
+.sr-only {
+     position: absolute;
+     width: 1px;
+     height: 1px;
+     overflow: hidden;
+      clip-path: inset(50%);
+}
+
+
 /* Hero */
 
 .hero {
