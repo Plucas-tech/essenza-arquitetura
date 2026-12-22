@@ -116,6 +116,10 @@ input, select, textarea, button {
     cursor: pointer;
 }
 
+.menu-checkbox {
+    display: none;
+}
+
 .menu-toggle svg {
     width: 28px;
     height: 28px;
